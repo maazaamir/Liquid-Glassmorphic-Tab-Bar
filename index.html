@@ -2,40 +2,31 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MDS Project 34 | Liquid Glass Tab Bar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>MDS Project 34 | Responsive Liquid Tab Bar</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
 </head>
 <body>
 
-    <div class="main-container">
-        <div class="nav-wrapper">
-            <div class="nav-indicator"></div>
-            
-            <div class="nav-item active" data-index="0">
-                <i class="ri-home-5-line"></i>
-                <span class="dot"></span>
+    <div class="app-container">
+        <main class="content">
+            <div class="mds-logo">MDS</div>
+            <h1>Project 34</h1>
+            <p>Liquid Glassmorphic UI</p>
+        </main>
+
+        <nav class="nav-container">
+            <div class="nav-wrapper">
+                <div class="nav-indicator"></div>
+                
+                <div class="nav-item active" data-index="0"><i class="ri-home-5-line"></i></div>
+                <div class="nav-item" data-index="1"><i class="ri-compass-3-line"></i></div>
+                <div class="nav-item" data-index="2"><i class="ri-add-circle-line"></i></div>
+                <div class="nav-item" data-index="3"><i class="ri-heart-3-line"></i></div>
+                <div class="nav-item" data-index="4"><i class="ri-user-6-line"></i></div>
             </div>
-            <div class="nav-item" data-index="1">
-                <i class="ri-compass-3-line"></i>
-                <span class="dot"></span>
-            </div>
-            <div class="nav-item" data-index="2">
-                <i class="ri-add-circle-line"></i>
-                <span class="dot"></span>
-            </div>
-            <div class="nav-item" data-index="3">
-                <i class="ri-heart-3-line"></i>
-                <span class="dot"></span>
-            </div>
-            <div class="nav-item" data-index="4">
-                <i class="ri-user-6-line"></i>
-                <span class="dot"></span>
-            </div>
-        </div>
-        
-        <p class="status-text">MDS STUDIO | PROJECT 34</p>
+        </nav>
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
